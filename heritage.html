@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Heritage - Scuderia Ferrari</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "background": "#0A0A0A",
+                        "on-background": "#e5e2e1",
+                        "ferrari-red": "#FF2800",
+                        "carbon-black": "#050505",
+                        "surface-container": "#141414",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Space Grotesk", "sans-serif"],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .timeline-line {
+            background: linear-gradient(to bottom, #FF2800 0%, #FF2800 50%, rgba(255,40,0,0) 100%);
+        }
+        .text-glow { text-shadow: 0 0 10px rgba(255, 40, 0, 0.4); }
+        .bg-grain {
+            background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
+            opacity: 0.05;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-ferrari-red selection:text-white">
+    <!-- TopAppBar -->
+    <header class="bg-[#0A0A0A] uppercase tracking-tighter font-bold border-b border-[#FF2800]/20 shadow-[0_4px_20px_rgba(255,40,0,0.1)] flex justify-between items-center w-full px-8 h-20 fixed z-50">
+        <div class="text-2xl font-black italic text-[#FF2800]">SCUDERIA FERRARI</div>
+        <nav class="hidden md:flex gap-8 h-full items-center">
+            <a class="text-gray-400 hover:text-[#FF2800] transition-colors" href="index.html">SQUADRA</a>
+            <a class="text-gray-400 hover:text-[#FF2800] transition-colors" href="tech-specs.html">VETTURA</a>
+            <a class="text-gray-400 hover:text-[#FF2800] transition-colors" href="standings.html">CLASSIFICA</a>
+            <a class="text-gray-400 hover:text-[#FF2800] transition-colors" href="race-hub.html">CRONOMETRO</a>
+            <a class="text-[#FF2800] border-b-2 border-[#FF2800] pb-1" href="heritage.html">EREDITÀ</a>
+        </nav>
+        <div class="flex items-center gap-4 text-[#FF2800]">
+            <button class="hover:text-white transition-colors"><span class="material-symbols-outlined">history_edu</span></button>
+        </div>
+    </header>
+
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative h-[70vh] flex items-center justify-center overflow-hidden border-b border-white/5">
+            <div class="absolute inset-0 z-0">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQLxlHlrP8wVKuDViln-12HV8MJpm9a1Mk6uEnVidlVXu_8K-EC7F631_rsk-n5IQwA4npc1jKVdnfvWtWbnrCLyCLtGIfSOFTYpWQczEVQ-CUrUbcp3WLsUhHrVZdUY2d-i5Wi9SpzV9arY-hf3-j8MrzRhUH01B_ZRTcb0DGDUw81rSR70GKGeXUBwPRTL5bk2HGZXuGbj16HZnxHayE4p5lREaAqHk6uGoDsMNG6RwelJSpEIMvRJVvpK-WvLQI3S2Euam-OxU" class="w-full h-full object-cover grayscale opacity-30">
+                <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background"></div>
+            </div>
+            <div class="relative z-10 text-center px-4">
+                <p class="text-ferrari-red font-bold tracking-[0.3em] uppercase text-sm mb-4">Unrivaled Legacy</p>
+                <h1 class="text-6xl md:text-8xl font-black italic text-white uppercase tracking-tighter text-glow">THE HERITAGE</h1>
+                <p class="max-w-2xl mx-auto mt-6 text-gray-400 text-lg">Born from the dream of Enzo Ferrari, a story written in blood, sweat, and crimson red. From the first turn in 1947 to the global icon of today.</p>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="py-24 px-8 max-w-7xl mx-auto relative">
+            <div class="absolute left-1/2 top-0 bottom-0 w-px timeline-line -translate-x-1/2 opacity-20 hidden md:block"></div>
+            
+            <div class="space-y-32">
+                <!-- 1950 -->
+                <div class="relative flex flex-col md:flex-row items-center gap-12 group">
+                    <div class="md:w-1/2 text-right hidden md:block">
+                        <span class="text-8xl font-black text-white/5 italic">1950</span>
+                    </div>
+                    <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-ferrari-red rounded-full z-10 hidden md:block group-hover:scale-150 transition-transform shadow-[0_0_15px_#FF2800]"></div>
+                    <div class="md:w-1/2 bg-surface-container p-8 border border-white/5 rounded-sm hover:border-ferrari-red/30 transition-all">
+                        <h3 class="text-4xl font-black text-white mb-4 italic">THE GENESIS</h3>
+                        <p class="text-gray-400 leading-relaxed">Scuderia Ferrari becomes the only team to compete in every single Formula 1 season since the inception of the World Championship in 1950.</p>
+                    </div>
+                </div>
+
+                <!-- 1975 -->
+                <div class="relative flex flex-col md:flex-row-reverse items-center gap-12 group">
+                    <div class="md:w-1/2 text-left hidden md:block">
+                        <span class="text-8xl font-black text-white/5 italic">1975</span>
+                    </div>
+                    <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-ferrari-red rounded-full z-10 hidden md:block group-hover:scale-150 transition-transform shadow-[0_0_15px_#FF2800]"></div>
+                    <div class="md:w-1/2 bg-surface-container p-8 border border-white/5 rounded-sm hover:border-ferrari-red/30 transition-all">
+                        <h3 class="text-4xl font-black text-white mb-4 italic">LAUDA ERA</h3>
+                        <p class="text-gray-400 leading-relaxed">Niki Lauda brings the title back to Maranello, cementing a new standard of technical precision and bravery that defines the team's DNA.</p>
+                    </div>
+                </div>
+
+                <!-- 2000 -->
+                <div class="relative flex flex-col md:flex-row items-center gap-12 group">
+                    <div class="md:w-1/2 text-right hidden md:block">
+                        <span class="text-8xl font-black text-white/5 italic">2000</span>
+                    </div>
+                    <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-ferrari-red rounded-full z-10 hidden md:block group-hover:scale-150 transition-transform shadow-[0_0_15px_#FF2800]"></div>
+                    <div class="md:w-1/2 bg-surface-container p-8 border border-white/5 rounded-sm hover:border-ferrari-red/30 transition-all">
+                        <h3 class="text-4xl font-black text-white mb-4 italic">THE DOMINANCE</h3>
+                        <p class="text-gray-400 leading-relaxed">Michael Schumacher and the dream team begin a five-year streak of total dominance, breaking every record in the sport's history.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Legend Cards -->
+        <section class="py-24 px-8 bg-carbon-black">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-3xl font-black text-white mb-16 uppercase tracking-tighter italic border-l-4 border-ferrari-red pl-6">Le Leggende</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Schumacher -->
+                    <div class="relative group overflow-hidden bg-background border border-white/5 hover:border-ferrari-red/50 transition-all">
+                        <div class="aspect-[4/5] overflow-hidden">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb8FwYWRUG7U2Yzg19ad-tllJ213mwd9WFFWPYnt1GuXgAua-NVsVOyh0bMHMOUhkhntUBFY7r7VsePin2UJvAjWKo_Ifxw90bvPxFos47lPJC8RAvfOSN-693zYFDAXIWLJdj4TrHVtYXtGRFjEKCFg-yg9uRGMDclyLfeFqM-1KV5LTA_mq3erw2xt__li5daoqHwLBdoRj-z-8BzZieNIfgPfg31DIcnQS71R5BKC50foMBA2vPG0VJ0vJP5fOKXjutNk-oeKA" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-white uppercase italic">Michael Schumacher</h4>
+                            <p class="text-ferrari-red font-mono text-sm mt-2 uppercase tracking-widest">78 Wins | 5 Titles with Ferrari</p>
+                        </div>
+                    </div>
+                    <!-- Lauda -->
+                    <div class="relative group overflow-hidden bg-background border border-white/5 hover:border-ferrari-red/50 transition-all">
+                        <div class="aspect-[4/5] overflow-hidden">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA921TwpaO2r_-XTtUs8Dy7mlR31xqyeQZOh1-0IeCLQ2x3jtz5xmcXfoLzSlVQRjBt5KuJQxHQIlkMaA_2l4boP1_NboZl83N11ZncRhv8enrMA1E_tvarsZGRcETpBI_byKwcorkoAeyZ0yuGN3aWgGr3ZUNC_V56DKAVCm2fWct6SyrXJCEKkhQoEV4bYEeUm335IEVU0BVTZr82tCdDJDFlZ0sDcQjXgELpwCM6KEjsUNc1YLcKTmfTIZ88rBmGJcgLLu--k9I" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-white uppercase italic">Niki Lauda</h4>
+                            <p class="text-ferrari-red font-mono text-sm mt-2 uppercase tracking-widest">15 Wins | 2 Titles with Ferrari</p>
+                        </div>
+                    </div>
+                    <!-- Fangio -->
+                    <div class="relative group overflow-hidden bg-background border border-white/5 hover:border-ferrari-red/50 transition-all">
+                        <div class="aspect-[4/5] overflow-hidden">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5fPeM8I4ZaRI2E1pgv_EgrQ-t7X3gvur0QjKVWD7o-N3rqLh2LUpRxKyBAAnZUTncb9IcDHuiu9SUyE-Wlv_o0u40zl8fDNOrbIcHPcnqLihtrpj_ptj5HaXtAKUh0gI7MJYRCrTyIMEtQgEIUfruwjcmQprAz6oubNIEMKycF5NcGkMh7eL7z7x91O5ZJnUqoIjoqHd0oRKkvj2m1IoQFIhUTKsSWWsPrXxw-ziF3T8JovhwcQ2gPgj40xO7tDej0DqswroUWL8" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-2xl font-black text-white uppercase italic">Juan Manuel Fangio</h4>
+                            <p class="text-ferrari-red font-mono text-sm mt-2 uppercase tracking-widest">3 Wins | 1 Title with Ferrari</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black py-12 px-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-2xl font-black italic text-white">SCUDERIA FERRARI</div>
+            <div class="flex gap-8 text-gray-500 text-xs uppercase tracking-widest">
+                <a href="index.html" class="hover:text-white transition-colors">Squadra</a>
+                <a href="tech-specs.html" class="hover:text-white transition-colors">Vettura</a>
+                <a href="standings.html" class="hover:text-white transition-colors">Classifica</a>
+                <a href="race-hub.html" class="hover:text-white transition-colors">Cronometro</a>
+            </div>
+            <div class="text-gray-600 text-[10px] uppercase tracking-tighter">© 2026 Scuderia Ferrari HP - Official Fan Portal</div>
+        </div>
+    </footer>
+</body>
+</html>

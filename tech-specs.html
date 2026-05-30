@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SF-24: ENGINEERING PERFECTION | Scuderia Ferrari HP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-fixed-dim": "#ffb4a5",
+                        "on-primary-container": "#590700",
+                        "on-primary-fixed": "#3f0400",
+                        "inverse-on-surface": "#313030",
+                        "on-tertiary-container": "#282a2a",
+                        "on-secondary-fixed": "#1f1c00",
+                        "surface-container-highest": "#353534",
+                        "surface-variant": "#353534",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "on-secondary": "#363100",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "tertiary-container": "#909191",
+                        "primary-fixed": "#ffdad3",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-surface": "#e5e2e1",
+                        "on-primary": "#650a00",
+                        "secondary-container": "#f9e500",
+                        "primary": "#ffb4a5",
+                        "secondary": "#ffffff",
+                        "inverse-surface": "#e5e2e1",
+                        "on-secondary-container": "#6f6600",
+                        "primary-container": "#ff5638",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface": "#131313",
+                        "inverse-primary": "#ba1b00",
+                        "secondary-fixed-dim": "#dac900",
+                        "background": "#131313",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-fixed": "#f9e500",
+                        "surface-bright": "#3a3939",
+                        "surface-dim": "#131313",
+                        "on-primary-fixed-variant": "#8f1200",
+                        "on-error": "#690005",
+                        "tertiary": "#c6c6c7",
+                        "outline-variant": "#5f3f38",
+                        "on-surface-variant": "#e9bcb3",
+                        "surface-tint": "#ffb4a5",
+                        "surface-container": "#201f1f",
+                        "surface-container-low": "#1c1b1b",
+                        "on-tertiary": "#2f3131",
+                        "error": "#ffb4ab",
+                        "on-background": "#e5e2e1",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary-fixed-variant": "#4f4800",
+                        "on-error-container": "#ffdad6",
+                        "outline": "#b0877f",
+                        "ferrari-red": "#FF2800",
+                        "carbon-black": "#0A0A0A"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "xl": "128px",
+                        "sm": "16px",
+                        "md": "32px",
+                        "lg": "64px",
+                        "margin-safe": "40px",
+                        "gutter": "24px",
+                        "xs": "8px",
+                        "unit": "4px"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Space Grotesk"],
+                        "display-xl": ["Space Grotesk"],
+                        "label-caps": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "body-md": ["Space Grotesk"],
+                        "mono-data": ["Space Grotesk"]
+                    },
+                    fontSize: {
+                        "body-lg": ["18px", { "lineHeight": "160%", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "display-xl": ["84px", { "lineHeight": "90%", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "100%", "letterSpacing": "0.15em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "120%", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "160%", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "mono-data": ["14px", { "lineHeight": "100%", "letterSpacing": "0.05em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .carbon-bg {
+            background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 2px, transparent 2px, transparent 4px);
+        }
+        .luce-line {
+            box-shadow: 0 0 4px rgba(255, 40, 0, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-carbon-black text-on-background font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-8 h-20 bg-[#0A0A0A]/80 backdrop-blur-xl border-b border-white/10 shadow-[0_0_15px_rgba(255,40,0,0.2)] font-['Space_Grotesk'] uppercase tracking-tighter hidden md:flex">
+<div class="text-2xl font-black text-[#FF2800] tracking-widest">SCUDERIA FERRARI</div>
+<nav class="flex gap-8">
+<a class="text-white/60 hover:text-white transition-colors hover:bg-white/5 transition-all duration-300" href="index.html">SQUADRA</a>
+<a class="text-[#FF2800] border-b-2 border-[#FF2800] pb-1 hover:bg-white/5 transition-all duration-300" href="tech-specs.html">SF-24</a>
+<a class="text-white/60 hover:text-white transition-colors hover:bg-white/5 transition-all duration-300" href="race-hub.html">Telemetry</a>
+<a class="text-white/60 hover:text-white transition-colors hover:bg-white/5 transition-all duration-300" href="standings.html">CLASSIFICA</a>
+<a class="text-white/60 hover:text-white transition-colors hover:bg-white/5 transition-all duration-300" href="heritage.html">EREDITÀ</a>
+</nav>
+<a href="race-hub.html" class="bg-[#FF2800] text-white px-6 py-2 hover:shadow-[0_0_15px_rgba(255,40,0,0.6)] transition-all font-label-caps uppercase flex items-center justify-center">LIVE DATA</a>
+</header>
+<!-- SideNavBar (Desktop Only) -->
+<nav class="fixed left-0 top-20 h-[calc(100vh-80px)] w-64 z-40 flex flex-col justify-between bg-[#0A0A0A] border-r border-white/5 border-r border-[#FF2800]/20 font-['Space_Grotesk'] font-bold text-xs tracking-widest hidden md:flex">
+<div class="p-6 pb-2">
+<div class="text-white/60 text-[10px] mb-1">TECHNICAL SPEC</div>
+<div class="text-[#FF2800] text-lg font-black tracking-widest">SF-24</div>
+</div>
+<div class="flex-1 mt-4 flex flex-col">
+<a class="bg-[#FF2800]/10 text-[#FF2800] border-l-4 border-[#FF2800] py-4 px-6 flex items-center gap-4 hover:bg-white/5 transition-all duration-200 ease-in-out" href="#overview">
+<span class="material-symbols-outlined">speed</span> Overview
+            </a>
+<a class="text-white/40 py-4 px-6 flex items-center gap-4 hover:text-white transition-all hover:bg-white/5 transition-all duration-200 ease-in-out" href="#power-unit">
+<span class="material-symbols-outlined">settings_input_component</span> Power Unit
+            </a>
+<a class="text-white/40 py-4 px-6 flex items-center gap-4 hover:text-white transition-all hover:bg-white/5 transition-all duration-200 ease-in-out" href="#aerodynamics">
+<span class="material-symbols-outlined">air</span> Aerodynamics
+            </a>
+<a class="text-white/40 py-4 px-6 flex items-center gap-4 hover:text-white transition-all hover:bg-white/5 transition-all duration-200 ease-in-out" href="#chassis">
+<span class="material-symbols-outlined">layers</span> Chassis
+            </a>
+<a class="text-white/40 py-4 px-6 flex items-center gap-4 hover:text-white transition-all hover:bg-white/5 transition-all duration-200 ease-in-out" href="#gallery">
+<span class="material-symbols-outlined">grid_view</span> Gallery
+            </a>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="md:ml-64 pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-end pb-lg px-8 lg:px-16 border-b border-white/10" id="overview">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60" data-alt="Dramatic, high-fidelity image of a red Formula 1 car in a dark, high-tech garage with red glowing accents and smoke" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5fPeM8I4ZaRI2E1pgv_EgrQ-t7X3gvur0QjKVWD7o-N3rqLh2LUpRxKyBAAnZUTncb9IcDHuiu9SUyE-Wlv_o0u40zl8fDNOrbIcHPcnqLihtrpj_ptj5HaXtAKUh0gI7MJYRCrTyIMEtQgEIUfruwjcmQprAz6oubNIEMKycF5NcGkMh7eL7z7x91O5ZJnUqoIjoqHd0oRKkvj2m1IoQFIhUTKsSWWsPrXxw-ziF3T8JovhwcQ2gPgj40xO7tDej0DqswroUWL8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-carbon-black via-carbon-black/60 to-transparent"></div>
+<div class="absolute top-1/4 right-1/4 w-96 h-1 border-t border-[#FF2800] luce-line transform rotate-45 opacity-50"></div>
+</div>
+<div class="relative z-10 w-full max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8 lg:col-span-9">
+<p class="font-label-caps text-ferrari-red mb-xs">PROJECT 676</p>
+<h1 class="font-display-xl text-white mb-md">SF-24: <br/>ENGINEERING <br/>PERFECTION</h1>
+</div>
+<div class="md:col-span-4 lg:col-span-3 flex flex-col justify-end gap-xs">
+<div class="bg-[#1A1A1A] border-l border-ferrari-red p-unit px-xs font-mono-data text-xs text-white/80">
+                        DRY WEIGHT: 798 KG
+                    </div>
+<div class="bg-[#1A1A1A] border-l border-ferrari-red p-unit px-xs font-mono-data text-xs text-white/80">
+                        PU: 066/12 1.6L V6
+                    </div>
+<div class="bg-[#1A1A1A] border-l border-ferrari-red p-unit px-xs font-mono-data text-xs text-white/80">
+                        CHASSIS: CARBON COMPOSITE
+                    </div>
+</div>
+</div>
+</section>
+<!-- Power Unit Section -->
+<section class="py-xl px-8 lg:px-16 border-b border-white/10 relative" id="power-unit">
+<div class="max-w-7xl mx-auto">
+<div class="flex items-center gap-4 mb-lg">
+<span class="material-symbols-outlined text-ferrari-red text-4xl">settings_input_component</span>
+<h2 class="font-headline-lg text-white">POWER UNIT</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-lg">
+<div class="bg-[#0F0F0F] carbon-bg border-t border-[#141414] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] p-md relative overflow-hidden">
+<div class="absolute top-0 right-0 w-16 h-16 border-t border-r border-ferrari-red/30 opacity-50 m-4"></div>
+<h3 class="font-headline-md text-white mb-xs border-b border-white/10 pb-2">066/12 1.6L V6</h3>
+<p class="text-white/70 mb-md">The internal combustion engine operates at a maximum of 15,000 RPM, strictly adhering to FIA regulations, delivering unprecedented thermal efficiency.</p>
+<div class="space-y-unit">
+<div class="flex justify-between items-center py-2 border-b border-white/5 font-mono-data text-sm">
+<span class="text-white/50">DISPLACEMENT</span>
+<span class="text-white">1600 cc</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-white/5 font-mono-data text-sm bg-black/20">
+<span class="text-white/50">MAX RPM</span>
+<span class="text-white">15,000</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-white/5 font-mono-data text-sm">
+<span class="text-white/50">SUPERCHARGING</span>
+<span class="text-white">Single Turbo</span>
+</div>
+</div>
+</div>
+<div class="grid grid-rows-2 gap-sm">
+<div class="bg-[#0F0F0F] p-6 border-l border-[#FF2800] relative">
+<div class="absolute inset-0 bg-ferrari-red/5"></div>
+<div class="relative z-10">
+<h4 class="font-label-caps text-ferrari-red mb-2">MGU-K (Kinetic)</h4>
+<p class="text-sm text-white/60 mb-4">Recovers kinetic energy during braking. Max power deployment 120 kW (163 cv), max recovery 2 MJ per lap.</p>
+<div class="w-full bg-[#1A1A1A] h-1 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-[#FF2800] to-[#ffb4a5] w-[80%] h-full"></div>
+</div>
+</div>
+</div>
+<div class="bg-[#0F0F0F] p-6 border-l border-[#dac900] relative">
+<div class="absolute inset-0 bg-[#dac900]/5"></div>
+<div class="relative z-10">
+<h4 class="font-label-caps text-[#dac900] mb-2">MGU-H (Heat)</h4>
+<p class="text-sm text-white/60 mb-4">Recovers thermal energy from exhaust gases. Unlimited energy transfer to battery or MGU-K directly.</p>
+<div class="w-full bg-[#1A1A1A] h-1 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-[#dac900] to-white w-[95%] h-full"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="md:ml-64 w-full py-12 px-8 flex flex-col items-center gap-6 bg-[#0A0A0A] border-t border-[#FF2800]/30 font-['Space_Grotesk'] text-[10px] uppercase tracking-[0.2em]">
+<div class="text-white font-bold text-lg mb-4">SCUDERIA FERRARI</div>
+<nav class="flex gap-8 mb-4">
+<a class="text-white/30 hover:text-[#FF2800] transition-colors" href="#">Privacy Policy</a>
+<a class="text-white/30 hover:text-[#FF2800] transition-colors" href="#">Cookie Policy</a>
+<a class="text-white/30 hover:text-[#FF2800] transition-colors" href="#">Legal</a>
+<a class="text-white/30 hover:text-[#FF2800] transition-colors" href="#">Contacts</a>
+</nav>
+<div class="text-white/50">© 2024 SCUDERIA FERRARI HP - TECHNICAL DIVISION</div>
+</footer>
+</body></html>

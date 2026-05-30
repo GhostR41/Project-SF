@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Classifica - Scuderia Ferrari</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "background": "#131313",
+                        "on-background": "#e5e2e1",
+                        "ferrari-red": "#FF2800",
+                        "carbon-black": "#0A0A0A",
+                        "carbon-raised": "#141414",
+                        "surface-container": "#201f1f",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Space Grotesk", "sans-serif"],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .luce-glow { text-shadow: 0 0 8px rgba(255, 40, 0, 0.6); }
+        .tech-divider { border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+        .zebra-row:nth-child(even) { background-color: #141414; }
+        .zebra-row:nth-child(odd) { background-color: #0A0A0A; }
+        .ferrari-row { background-color: rgba(255, 40, 0, 0.1) !important; border-left: 4px solid #FF2800; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-ferrari-red selection:text-white">
+    <!-- TopAppBar -->
+    <header class="bg-[#0A0A0A] uppercase tracking-tighter font-bold border-b border-[#FF2800]/20 shadow-[0_4px_20px_rgba(255,40,0,0.1)] flex justify-between items-center w-full px-8 h-20 fixed z-50">
+        <div class="text-2xl font-black italic text-[#FF2800]">SCUDERIA FERRARI</div>
+        <nav class="hidden md:flex gap-8 h-full items-center">
+            <a class="text-gray-400 hover:text-[#FF2800] transition-colors" href="index.html">SQUADRA</a>
+            <a class="text-gray-400 hover:text-[#FF2800] transition-colors" href="tech-specs.html">VETTURA</a>
+            <a class="text-[#FF2800] border-b-2 border-[#FF2800] pb-1" href="standings.html">CLASSIFICA</a>
+            <a class="text-gray-400 hover:text-[#FF2800] transition-colors" href="race-hub.html">CRONOMETRO</a>
+            <a class="text-gray-400 hover:text-[#FF2800] transition-colors" href="heritage.html">EREDITÀ</a>
+        </nav>
+        <div class="flex items-center gap-4 text-[#FF2800]">
+            <button class="hover:text-white transition-colors"><span class="material-symbols-outlined">account_circle</span></button>
+        </div>
+    </header>
+
+    <!-- SideNavBar -->
+    <aside class="bg-[#0A0A0A]/95 backdrop-blur-xl text-xs font-mono tracking-widest h-full w-64 border-r border-white/5 fixed left-0 top-20 hidden md:flex flex-col z-40">
+        <div class="p-6 tech-divider">
+            <div class="text-on-background font-bold mb-1">STANDINGS</div>
+            <div class="text-gray-500">Season 2024/25</div>
+        </div>
+        <nav class="flex-1 py-4 flex flex-col gap-2">
+            <a class="text-[#FF2800] font-bold border-l-4 border-[#FF2800] pl-4 bg-[#FF2800]/5 py-3 flex items-center gap-3" href="#drivers">
+                <span class="material-symbols-outlined text-[18px]">person</span> Driver Standings
+            </a>
+            <a class="text-gray-500 pl-5 py-3 flex items-center gap-3 hover:bg-white/5 hover:text-white transition-all" href="#constructors">
+                <span class="material-symbols-outlined text-[18px]">groups</span> Constructors
+            </a>
+            <a class="text-gray-500 pl-5 py-3 flex items-center gap-3 hover:bg-white/5 hover:text-white transition-all" href="#results">
+                <span class="material-symbols-outlined text-[18px]">history</span> Latest Results
+            </a>
+        </nav>
+    </aside>
+
+    <main class="md:ml-64 pt-28 p-8 max-w-6xl">
+        <h1 class="text-4xl font-black italic text-white mb-8 uppercase tracking-tighter">Campionato del Mondo</h1>
+        
+        <!-- Driver Standings Section -->
+        <section id="drivers" class="mb-12">
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="text-xl font-bold text-ferrari-red uppercase tracking-widest flex items-center gap-2">
+                    <span class="w-8 h-1 bg-ferrari-red"></span> Piloti
+                </h2>
+                <span class="text-xs text-gray-500 font-mono" id="driver-update-time">Loading...</span>
+            </div>
+            <div class="bg-carbon-raised border border-white/5 rounded-sm overflow-hidden shadow-2xl">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-black/40 text-gray-500 text-[10px] uppercase tracking-widest font-bold">
+                            <th class="p-4">Pos</th>
+                            <th class="p-4">Driver</th>
+                            <th class="p-4">Team</th>
+                            <th class="p-4 text-right">Points</th>
+                        </tr>
+                    </thead>
+                    <tbody id="driver-standings-body">
+                        <!-- Loaded via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Constructor Standings Section -->
+        <section id="constructors">
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="text-xl font-bold text-ferrari-red uppercase tracking-widest flex items-center gap-2">
+                    <span class="w-8 h-1 bg-ferrari-red"></span> Costruttori
+                </h2>
+            </div>
+            <div class="bg-carbon-raised border border-white/5 rounded-sm overflow-hidden shadow-2xl">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-black/40 text-gray-500 text-[10px] uppercase tracking-widest font-bold">
+                            <th class="p-4">Pos</th>
+                            <th class="p-4">Constructor</th>
+                            <th class="p-4 text-right">Points</th>
+                        </tr>
+                    </thead>
+                    <tbody id="constructor-standings-body">
+                        <!-- Loaded via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script type="module">
+        import { fetchDriverStandings, fetchConstructorStandings } from './api.js';
+
+        async function init() {
+            const drivers = await fetchDriverStandings();
+            const constructors = await fetchConstructorStandings();
+            
+            const driverBody = document.getElementById('driver-standings-body');
+            const constructorBody = document.getElementById('constructor-standings-body');
+            
+            driverBody.innerHTML = drivers.map(d => `
+                <tr class="zebra-row border-b border-white/5 hover:bg-white/5 transition-colors ${d.Constructor.constructorId === 'ferrari' ? 'ferrari-row' : ''}">
+                    <td class="p-4 font-black italic text-lg">${d.position}</td>
+                    <td class="p-4 font-bold text-white">${d.Driver.givenName} ${d.Driver.familyName} <span class="text-xs text-gray-500 font-mono ml-2">#${d.Driver.code || ''}</span></td>
+                    <td class="p-4 text-gray-400 text-sm uppercase">${d.Constructor.name}</td>
+                    <td class="p-4 text-right font-black text-ferrari-red">${d.points}</td>
+                </tr>
+            `).join('');
+
+            constructorBody.innerHTML = constructors.map(c => `
+                <tr class="zebra-row border-b border-white/5 hover:bg-white/5 transition-colors ${c.Constructor.constructorId === 'ferrari' ? 'ferrari-row' : ''}">
+                    <td class="p-4 font-black italic text-lg">${c.position}</td>
+                    <td class="p-4 font-bold text-white uppercase">${c.Constructor.name}</td>
+                    <td class="p-4 text-right font-black text-ferrari-red">${c.points}</td>
+                </tr>
+            `).join('');
+
+            document.getElementById('driver-update-time').innerText = 'LIVE UPDATED';
+        }
+
+        init();
+    </script>
+</body>
+</html>

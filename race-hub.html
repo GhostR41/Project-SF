@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Race Hub - Scuderia Ferrari</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#e5e2e1",
+                        "surface-container-high": "#2a2a2a",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-secondary-fixed": "#1f1c00",
+                        "inverse-on-surface": "#313030",
+                        "secondary": "#ffffff",
+                        "secondary-fixed": "#f9e500",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-variant": "#353534",
+                        "on-secondary-container": "#6f6600",
+                        "secondary-container": "#f9e500",
+                        "surface-dim": "#131313",
+                        "outline": "#b0877f",
+                        "primary-fixed": "#ffdad3",
+                        "inverse-primary": "#ba1b00",
+                        "inverse-surface": "#e5e2e1",
+                        "primary-fixed-dim": "#ffb4a5",
+                        "outline-variant": "#5f3f38",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-secondary-fixed-variant": "#4f4800",
+                        "tertiary": "#c6c6c7",
+                        "on-secondary": "#363100",
+                        "on-primary-fixed-variant": "#8f1200",
+                        "surface-container": "#201f1f",
+                        "on-surface": "#e5e2e1",
+                        "error": "#ffb4ab",
+                        "error-container": "#93000a",
+                        "on-tertiary-container": "#282a2a",
+                        "tertiary-container": "#909191",
+                        "primary-container": "#ff5638",
+                        "on-error": "#690005",
+                        "on-tertiary": "#2f3131",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#ffb4a5",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-container-low": "#1c1b1b",
+                        "surface-container-highest": "#353534",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface": "#131313",
+                        "primary": "#ffb4a5",
+                        "surface-bright": "#3a3939",
+                        "on-surface-variant": "#e9bcb3",
+                        "secondary-fixed-dim": "#dac900",
+                        "on-primary-container": "#590700",
+                        "on-primary-fixed": "#3f0400",
+                        "background": "#131313",
+                        "on-primary": "#650a00",
+                        "ferrari-red": "#FF2800",
+                        "carbon-black": "#0A0A0A",
+                        "carbon-raised": "#141414",
+                        "glass-surface": "rgba(15, 15, 15, 0.4)"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "md": "32px",
+                        "xs": "8px",
+                        "lg": "64px",
+                        "gutter": "24px",
+                        "margin-safe": "40px",
+                        "xl": "128px",
+                        "sm": "16px"
+                    },
+                    "fontFamily": {
+                        "mono-data": ["Space Grotesk", "monospace"],
+                        "headline-lg": ["Space Grotesk", "sans-serif"],
+                        "label-caps": ["Space Grotesk", "sans-serif"],
+                        "headline-md": ["Space Grotesk", "sans-serif"],
+                        "body-lg": ["Space Grotesk", "sans-serif"],
+                        "display-xl": ["Space Grotesk", "sans-serif"],
+                        "body-md": ["Space Grotesk", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "mono-data": ["14px", { "lineHeight": "100%", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg": ["48px", { "lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "100%", "letterSpacing": "0.15em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "120%", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "160%", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "display-xl": ["84px", { "lineHeight": "90%", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "160%", "letterSpacing": "0em", "fontWeight": "400" }]
+                    },
+                    "backgroundImage": {
+                        "carbon-fiber": "url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"4\" height=\"4\" viewBox=\"0 0 4 4\"><rect width=\"4\" height=\"4\" fill=\"none\"/><path d=\"M0 0l4 4M0 4l4-4\" stroke=\"%23ffffff\" stroke-width=\"0.5\" stroke-opacity=\"0.02\"/></svg>')"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .luce-glow { text-shadow: 0 0 8px rgba(255, 40, 0, 0.6); }
+        .border-glow { box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 0 15px rgba(255, 40, 0, 0.1); }
+        .glass-panel { backdrop-filter: blur(20px); }
+        .tech-divider { border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+        .zebra-row:nth-child(even) { background-color: #0D0D0D; }
+        .zebra-row:nth-child(odd) { background-color: #0A0A0A; }
+    </style>
+</head>
+<body class="bg-carbon-black text-on-background font-body-md min-h-screen overflow-x-hidden selection:bg-ferrari-red selection:text-white">
+<!-- TopAppBar -->
+<header class="bg-[#0A0A0A] font-['Space_Grotesk'] uppercase tracking-tighter font-bold docked full-width top-0 border-b border-[#FF2800]/20 shadow-[0_4px_20px_rgba(255,40,0,0.1)] flex justify-between items-center w-full px-8 py-4 h-20 fixed z-50">
+<div class="text-2xl font-black italic text-[#FF2800]">SCUDERIA FERRARI</div>
+<nav class="hidden md:flex gap-8 border-b border-white/10 h-full items-end pb-2">
+<a class="text-gray-400 font-medium hover:text-[#FF2800] transition-colors duration-300" href="index.html">SQUADRA</a>
+<a class="text-gray-400 font-medium hover:text-[#FF2800] transition-colors duration-300" href="tech-specs.html">VETTURA</a>
+<a class="text-gray-400 font-medium hover:text-[#FF2800] transition-colors duration-300" href="standings.html">CLASSIFICA</a>
+<a class="text-[#FF2800] border-b-2 border-[#FF2800] pb-1 opacity-80 scale-95 transition-all" href="race-hub.html">CRONOMETRO</a>
+<a class="text-gray-400 font-medium hover:text-[#FF2800] transition-colors duration-300" href="heritage.html">EREDITÀ</a>
+</nav>
+<div class="flex items-center gap-4 text-[#FF2800]">
+<button class="hover:text-white transition-colors"><span class="material-symbols-outlined">account_circle</span></button>
+<button class="hover:text-white transition-colors"><span class="material-symbols-outlined">settings</span></button>
+</div>
+</header>
+<!-- SideNavBar -->
+<aside class="bg-[#0A0A0A]/95 backdrop-blur-xl font-['Space_Grotesk'] text-xs font-mono tracking-widest docked left-0 h-full w-64 border-r border-white/5 divide-y divide-white/5 flat no shadows fixed left-0 top-20 bottom-0 hidden md:flex flex-col z-40">
+<div class="p-6 tech-divider">
+<div class="text-on-background font-bold mb-1">RACE HUB</div>
+<div class="text-gray-500">Telemetry v4.2</div>
+</div>
+<nav class="flex-1 py-4 flex flex-col gap-2">
+<a class="text-gray-500 pl-5 py-3 flex items-center gap-3 hover:bg-white/5 hover:text-white transition-all hover:translate-x-1 duration-200" href="race-hub.html">
+<span class="material-symbols-outlined text-[18px]">monitoring</span> Live Telemetry
+            </a>
+<a class="text-gray-500 pl-5 py-3 flex items-center gap-3 hover:bg-white/5 hover:text-white transition-all hover:translate-x-1 duration-200" href="race-hub.html#circuit">
+<span class="material-symbols-outlined text-[18px]">map</span> Circuit Map
+            </a>
+<a class="text-gray-500 pl-5 py-3 flex items-center gap-3 hover:bg-white/5 hover:text-white transition-all hover:translate-x-1 duration-200" href="standings.html">
+<span class="material-symbols-outlined text-[18px]">flag</span> Race Results
+            </a>
+<a class="text-gray-500 pl-5 py-3 flex items-center gap-3 hover:bg-white/5 hover:text-white transition-all hover:translate-x-1 duration-200" href="standings.html">
+<span class="material-symbols-outlined text-[18px]">leaderboard</span> Championship
+            </a>
+</nav>
+<div class="p-6 tech-divider">
+<button class="w-full bg-ferrari-red text-white py-3 font-bold uppercase tracking-wider hover:shadow-[0_0_15px_rgba(255,40,0,0.5)] transition-shadow">LIVE DATA</button>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<a class="text-gray-500 pl-5 py-2 flex items-center gap-3 hover:bg-white/5 hover:text-white transition-all hover:translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">settings</span> Settings
+            </a>
+<a class="text-gray-500 pl-5 py-2 flex items-center gap-3 hover:bg-white/5 hover:text-white transition-all hover:translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">help</span> Support
+            </a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="md:ml-64 pt-20 p-gutter md:p-md lg:p-lg">
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter">
+<!-- Live Center Map Section -->
+<div class="xl:col-span-8 space-y-gutter">
+<section class="bg-[#0F0F0F] bg-carbon-fiber border-glow rounded-sm overflow-hidden relative border border-white/5">
+<div class="p-4 tech-divider flex justify-between items-center bg-carbon-raised relative z-10">
+<h2 class="font-label-caps text-on-background flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-ferrari-red animate-pulse"></span> LIVE CIRCUIT: MONZA
+                        </h2>
+<div class="font-mono-data text-ferrari-red">LAP 42/53</div>
+</div>
+<div class="relative h-[400px] bg-[#050505] flex items-center justify-center p-8 overflow-hidden">
+<!-- Abstract Circuit Map Graphic -->
+<img alt="Circuit Map Background" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-screen" data-alt="abstract dark technical schematic of a race track layout with glowing grid lines on a black background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQLxlHlrP8wVKuDViln-12HV8MJpm9a1Mk6uEnVidlVXu_8K-EC7F631_rsk-n5IQwA4npc1jKVdnfvWtWbnrCLyCLtGIfSOFTYpWQczEVQ-CUrUbcp3WLsUhHrVZdUY2d-i5Wi9SpzV9arY-hf3-j8MrzRhUH01B_ZRTcb0DGDUw81rSR70GKGeXUBwPRTL5bk2HGZXuGbj16HZnxHayE4p5lREaAqHk6uGoDsMNG6RwelJSpEIMvRJVvpK-WvLQI3S2Euam-OxU"/>
+<!-- HUD Overlays -->
+<div class="absolute top-4 left-4 w-4 h-4 border-t border-l border-ferrari-red/50"></div>
+<div class="absolute top-4 right-4 w-4 h-4 border-t border-r border-ferrari-red/50"></div>
+<div class="absolute bottom-4 left-4 w-4 h-4 border-b border-l border-ferrari-red/50"></div>
+<div class="absolute bottom-4 right-4 w-4 h-4 border-b border-r border-ferrari-red/50"></div>
+<!-- Circuit Path SVG Placeholder -->
+<svg class="w-full h-full max-w-[600px] opacity-40" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 800 400">
+<path d="M 100 200 C 100 100, 300 100, 400 200 C 500 300, 700 300, 700 200 C 700 100, 500 50, 400 150 C 300 250, 100 300, 100 200 Z" stroke="#333" stroke-width="4"></path>
+</svg>
+<!-- Driver Dots -->
+<div class="absolute top-[45%] left-[60%] w-3 h-3 bg-ferrari-red rounded-full shadow-[0_0_10px_#FF2800] z-20">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 font-mono-data text-[10px] text-white bg-carbon-black/80 px-1 border border-ferrari-red/50">LEC</div>
+</div>
+<div class="absolute top-[55%] left-[40%] w-3 h-3 bg-ferrari-red rounded-full shadow-[0_0_10px_#FF2800] z-20">
+<div class="absolute -bottom-6 left-1/2 -translate-x-1/2 font-mono-data text-[10px] text-white bg-carbon-black/80 px-1 border border-ferrari-red/50">HAM</div>
+</div>
+</div>
+<div class="p-6 bg-carbon-raised relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="space-y-1">
+<div class="font-label-caps text-gray-500">LIVE POSITION</div>
+<div class="font-mono-data text-ferrari-red luce-glow">P2: CHARLES LECLERC</div>
+<div class="font-mono-data text-gray-400">P4: LEWIS HAMILTON</div>
+</div>
+<div class="space-y-1 border-l border-white/5 pl-6">
+<div class="font-label-caps text-gray-500">GAP TO LEADER</div>
+<div class="font-mono-data text-white">+ 2.451s</div>
+<div class="font-mono-data text-gray-400">+ 8.120s</div>
+</div>
+<div class="space-y-2 border-l border-white/5 pl-6">
+<div class="font-label-caps text-gray-500">LIVE TELEMETRY (LEC)</div>
+<div class="flex flex-col gap-1">
+    <div class="flex justify-between font-mono-data text-xs">
+        <span class="text-gray-400">SPEED</span>
+        <span class="text-white" id="lec-speed">--- KM/H</span>
+    </div>
+    <div class="flex justify-between font-mono-data text-xs">
+        <span class="text-gray-400">RPM</span>
+        <span class="text-white" id="lec-rpm">---</span>
+    </div>
+    <div class="flex justify-between font-mono-data text-xs">
+        <span class="text-gray-400">GEAR</span>
+        <span class="text-white" id="lec-gear">-</span>
+    </div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Calendar & Standings -->
+<div class="xl:col-span-4 space-y-gutter">
+<!-- Race Calendar Timeline -->
+<section class="bg-[#0F0F0F] bg-carbon-fiber border-glow rounded-sm border border-white/5 p-6">
+<h3 class="font-label-caps text-on-background mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span> RACE CALENDAR
+                    </h3>
+<div class="relative border-l border-white/10 ml-3 space-y-6">
+<!-- Past -->
+<div class="relative pl-6">
+<div class="absolute -left-[5px] top-1 w-2 h-2 rounded-full bg-gray-600"></div>
+<div class="font-mono-data text-gray-500 text-xs mb-1">COMPLETED</div>
+<div class="font-body-md text-gray-400">Bahrain Grand Prix</div>
+<div class="font-mono-data text-xs text-gray-600 mt-1">LEC P3 | HAM P7</div>
+</div>
+<!-- Live -->
+<div class="relative pl-6">
+<div class="absolute -left-[5px] top-1 w-2 h-2 rounded-full bg-ferrari-red shadow-[0_0_8px_#FF2800]"></div>
+<div class="font-mono-data text-ferrari-red text-xs mb-1 animate-pulse">ACTIVE NOW</div>
+<div class="font-body-md text-white font-bold">Italian Grand Prix</div>
+<div class="font-mono-data text-xs text-ferrari-red mt-1">MONZA</div>
+</div>
+<!-- Future -->
+<div class="relative pl-6">
+<div class="absolute -left-[5px] top-1 w-2 h-2 rounded-full bg-white/20"></div>
+<div class="font-mono-data text-gray-500 text-xs mb-1">UPCOMING</div>
+<div class="font-body-md text-gray-400">Singapore GP</div>
+</div>
+</div>
+</section>
+<!-- Championship Standings -->
+<section class="bg-[#0F0F0F] bg-carbon-fiber border-glow rounded-sm border border-white/5">
+<div class="p-4 tech-divider flex justify-between items-center bg-carbon-raised">
+<h3 class="font-label-caps text-on-background">CHAMPIONSHIP</h3>
+</div>
+<!-- Drivers -->
+<div class="p-4">
+<div class="font-mono-data text-xs text-gray-500 mb-2">DRIVERS</div>
+<div class="space-y-1">
+<div class="flex justify-between items-center p-2 zebra-row font-mono-data text-sm">
+<span class="text-gray-400 w-6">1</span>
+<span class="text-white flex-1">VERSTAPPEN</span>
+<span class="text-gray-400">285</span>
+</div>
+<div class="flex justify-between items-center p-2 bg-[#FF2800]/10 border-l-2 border-ferrari-red font-mono-data text-sm">
+<span class="text-ferrari-red w-6">2</span>
+<span class="text-white flex-1 font-bold">LECLERC</span>
+<span class="text-ferrari-red font-bold">254</span>
+</div>
+<div class="flex justify-between items-center p-2 zebra-row font-mono-data text-sm">
+<span class="text-gray-400 w-6">3</span>
+<span class="text-white flex-1">NORRIS</span>
+<span class="text-gray-400">210</span>
+</div>
+<div class="flex justify-between items-center p-2 bg-[#FF2800]/10 border-l-2 border-ferrari-red font-mono-data text-sm">
+<span class="text-ferrari-red w-6">4</span>
+<span class="text-white flex-1 font-bold">HAMILTON</span>
+<span class="text-ferrari-red font-bold">198</span>
+</div>
+</div>
+</div>
+<div class="tech-divider"></div>
+<!-- Constructors -->
+<div class="p-4">
+<div class="font-mono-data text-xs text-gray-500 mb-2">CONSTRUCTORS</div>
+<div class="space-y-1">
+<div class="flex justify-between items-center p-2 zebra-row font-mono-data text-sm">
+<span class="text-gray-400 w-6">1</span>
+<span class="text-white flex-1">RED BULL</span>
+<span class="text-gray-400">460</span>
+</div>
+<div class="flex justify-between items-center p-2 bg-[#FF2800]/10 border-l-2 border-ferrari-red font-mono-data text-sm">
+<span class="text-ferrari-red w-6">2</span>
+<span class="text-white flex-1 font-bold">SCUDERIA FERRARI</span>
+<span class="text-ferrari-red font-bold">452</span>
+</div>
+<div class="flex justify-between items-center p-2 zebra-row font-mono-data text-sm">
+<span class="text-gray-400 w-6">3</span>
+<span class="text-white flex-1">MCLAREN</span>
+<span class="text-gray-400">380</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<script type="module">
+    import { fetchLatestSession, fetchDriverStandings, fetchConstructorStandings, fetchCarData } from './api.js';
+
+    async function updateRaceHub() {
+        const session = await fetchLatestSession();
+        if (session) {
+            const circuitElem = document.querySelector('.font-label-caps.text-on-background');
+            if (circuitElem) {
+                circuitElem.innerHTML = `<span class="w-2 h-2 rounded-full bg-ferrari-red animate-pulse"></span> LIVE CIRCUIT: ${session.circuit_short_name.toUpperCase()}`;
+            }
+            const sessionNameElem = document.querySelector('.font-mono-data.text-ferrari-red');
+            if (sessionNameElem) {
+                sessionNameElem.innerText = session.session_name.toUpperCase();
+            }
+
+            // Fetch Telemetry for Leclerc (16)
+            const telemetry = await fetchCarData(session.session_key, 16);
+            if (telemetry) {
+                document.getElementById('lec-speed').innerText = `${telemetry.speed} KM/H`;
+                document.getElementById('lec-rpm').innerText = telemetry.rpm;
+                document.getElementById('lec-gear').innerText = telemetry.n_gear;
+            }
+        }
+
+        const drivers = await fetchDriverStandings();
+        const driversList = document.querySelector('.xl:col-span-4 .space-y-1');
+        if (driversList && drivers.length > 0) {
+            driversList.innerHTML = drivers.slice(0, 5).map(d => `
+                <div class="flex justify-between items-center p-2 ${d.Constructor.constructorId === 'ferrari' ? 'bg-[#FF2800]/10 border-l-2 border-ferrari-red' : 'zebra-row'} font-mono-data text-sm">
+                    <span class="${d.Constructor.constructorId === 'ferrari' ? 'text-ferrari-red' : 'text-gray-400'} w-6">${d.position}</span>
+                    <span class="text-white flex-1 ${d.Constructor.constructorId === 'ferrari' ? 'font-bold' : ''}">${d.Driver.familyName.toUpperCase()}</span>
+                    <span class="${d.Constructor.constructorId === 'ferrari' ? 'text-ferrari-red font-bold' : 'text-gray-400'}">${d.points}</span>
+                </div>
+            `).join('');
+        }
+
+        const constructors = await fetchConstructorStandings();
+        const constructorsList = document.querySelectorAll('.xl:col-span-4 .space-y-1')[1];
+        if (constructorsList && constructors.length > 0) {
+            constructorsList.innerHTML = constructors.slice(0, 5).map(c => `
+                <div class="flex justify-between items-center p-2 ${c.Constructor.constructorId === 'ferrari' ? 'bg-[#FF2800]/10 border-l-2 border-ferrari-red' : 'zebra-row'} font-mono-data text-sm">
+                    <span class="${c.Constructor.constructorId === 'ferrari' ? 'text-ferrari-red' : 'text-gray-400'} w-6">${c.position}</span>
+                    <span class="text-white flex-1 ${c.Constructor.constructorId === 'ferrari' ? 'font-bold' : ''}">${c.Constructor.name.toUpperCase()}</span>
+                    <span class="${c.Constructor.constructorId === 'ferrari' ? 'text-ferrari-red font-bold' : 'text-gray-400'}">${c.points}</span>
+                </div>
+            `).join('');
+        }
+    }
+
+    updateRaceHub();
+    setInterval(updateRaceHub, 10000); // Update every 10s for better live feel
+</script>
+</body></html>

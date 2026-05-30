@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Scuderia Ferrari - Technical Performance Division</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#6f6600",
+                        "error": "#ffb4ab",
+                        "inverse-surface": "#e5e2e1",
+                        "error-container": "#93000a",
+                        "outline-variant": "#5f3f38",
+                        "on-error-container": "#ffdad6",
+                        "primary-container": "#ff5638",
+                        "surface-container-high": "#2a2a2a",
+                        "primary-fixed": "#ffdad3",
+                        "primary": "#ffb4a5",
+                        "on-background": "#e5e2e1",
+                        "surface-bright": "#3a3939",
+                        "surface-container-highest": "#353534",
+                        "on-error": "#690005",
+                        "primary-fixed-dim": "#ffb4a5",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "secondary-fixed-dim": "#dac900",
+                        "inverse-primary": "#ba1b00",
+                        "on-primary": "#650a00",
+                        "secondary": "#ffffff",
+                        "surface": "#131313",
+                        "on-secondary-fixed-variant": "#4f4800",
+                        "surface-container-low": "#1c1b1b",
+                        "background": "#131313",
+                        "on-primary-fixed": "#3f0400",
+                        "tertiary": "#c6c6c7",
+                        "on-secondary-fixed": "#1f1c00",
+                        "inverse-on-surface": "#313030",
+                        "secondary-container": "#f9e500",
+                        "on-surface": "#e5e2e1",
+                        "tertiary-container": "#909191",
+                        "on-surface-variant": "#e9bcb3",
+                        "on-primary-fixed-variant": "#8f1200",
+                        "on-secondary": "#363100",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-tertiary": "#2f3131",
+                        "surface-variant": "#353534",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-primary-container": "#590700",
+                        "secondary-fixed": "#f9e500",
+                        "surface-dim": "#131313",
+                        "on-tertiary-container": "#282a2a",
+                        "surface-tint": "#ffb4a5",
+                        "outline": "#b0877f",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface-container": "#201f1f",
+                        "ferrari-red": "#FF2800",
+                        "carbon": "#0A0A0A"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "8px",
+                        "xl": "128px",
+                        "lg": "64px",
+                        "unit": "4px",
+                        "gutter": "24px",
+                        "md": "32px",
+                        "sm": "16px",
+                        "margin-safe": "40px"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"],
+                        "body-md": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "label-caps": ["Space Grotesk"],
+                        "body-lg": ["Space Grotesk"],
+                        "mono-data": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["84px", { "lineHeight": "90%", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "120%", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "160%", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "100%", "letterSpacing": "0.15em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "160%", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "mono-data": ["14px", { "lineHeight": "100%", "letterSpacing": "0.05em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .luce-border-red {
+            border-top: 1px solid rgba(255, 40, 0, 0.5);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 0 8px rgba(255, 40, 0, 0.2);
+        }
+        .luce-border-yellow {
+            border-top: 1px solid rgba(249, 229, 0, 0.5);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 0 8px rgba(249, 229, 0, 0.2);
+        }
+        .bg-carbon-texture {
+            background-color: #0F0F0F;
+            background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 1px, transparent 1px, transparent 4px);
+        }
+        .text-glow-red {
+            text-shadow: 0 0 10px rgba(255, 40, 0, 0.6);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-ferrari-red selection:text-white">
+<!-- TopNavBar (JSON execution) -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-12 py-4 bg-black/40 backdrop-blur-xl docked full-width top-0 border-b border-[#FF2800]/30 shadow-[0_1px_10px_rgba(255,40,0,0.2)] flat no shadows">
+<div class="text-2xl font-black italic text-white tracking-widest">
+            SCUDERIA FERRARI
+        </div>
+<div class="hidden md:flex gap-8 items-center font-space-grotesk uppercase tracking-tighter font-bold text-sm">
+<a class="text-[#FF2800] border-b-2 border-[#FF2800] pb-1 scale-95 duration-150" href="index.html">SQUADRA</a>
+<a class="text-gray-400 hover:text-white transition-colors hover:bg-[#FF2800] hover:text-white transition-all duration-300" href="tech-specs.html">VETTURA</a>
+<a class="text-gray-400 hover:text-white transition-colors hover:bg-[#FF2800] hover:text-white transition-all duration-300" href="race-hub.html">CRONOMETRO</a>
+<a class="text-gray-400 hover:text-white transition-colors hover:bg-[#FF2800] hover:text-white transition-all duration-300" href="standings.html">CLASSIFICA</a>
+<a class="text-gray-400 hover:text-white transition-colors hover:bg-[#FF2800] hover:text-white transition-all duration-300" href="heritage.html">EREDITÀ</a>
+</div>
+<button class="bg-[#FF2800] text-white px-6 py-2 uppercase font-bold text-sm tracking-widest hover:shadow-[0_0_15px_rgba(255,40,0,0.6)] transition-all">
+            JOIN THE PADDOCK
+        </button>
+</nav>
+<main>
+<!-- Section 1: Hero -->
+<section class="relative w-full h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 w-full h-full">
+<img alt="Formula 1 car roaring off the starting grid, dramatic high contrast lighting, raw speed, technical precision" class="object-cover w-full h-full opacity-60" data-alt="Formula 1 car roaring off the starting grid, dramatic high contrast lighting, raw speed, technical precision" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkokXT12WZa8FGolEasCyY8FtRiACQ9mLVXWL-rXHAAgl_t3YgzMi7zSDNpVMvxSa8kMqaRwJSphkzBMbuTHbO3jvI27JlV7Tc_UY9Lx-fEucvY1P_H9YFBujLqO5aTS8X-ZFXpH4CIPLu9m6mFMorRuWDgCwdkP8PT-rDLv2-_zd8ZKIInJ8xInqBMAu4wJulcr73EfgWXr0lfgpZSZFQog-CcYH84rB8Y0HoJl149668XIND9fsAiD-3Bz13omB8PiXK4VFWinU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-black/40 to-transparent"></div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-5xl mx-auto flex flex-col items-center gap-lg pt-xl">
+<h1 class="font-display-xl text-display-xl text-white uppercase italic text-glow-red tracking-tighter">
+                    SQUADRA FERRARI
+                </h1>
+<div class="flex flex-col items-center gap-xs">
+<a href="race-hub.html" class="bg-ferrari-red text-white uppercase font-label-caps text-label-caps px-12 py-4 tracking-widest hover:shadow-[0_0_20px_rgba(255,40,0,0.8)] transition-all flex items-center gap-2 group">
+                        ENTER THE PADDOCK
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<div class="h-12 w-px bg-white/20 mt-8"></div>
+</div>
+</div>
+</section>
+<!-- Section 2: Drivers (I PILOTI) -->
+<section class="py-xl px-gutter md:px-12 bg-background relative z-10">
+<div class="max-w-7xl mx-auto">
+<div class="flex items-center gap-sm mb-lg">
+<div class="w-12 h-px bg-ferrari-red"></div>
+<h2 class="font-headline-lg text-headline-lg text-white uppercase tracking-tighter">I PILOTI</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Leclerc Card -->
+<div class="bg-carbon-texture luce-border-red relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 font-display-xl text-[120px] leading-none text-white italic">16</div>
+<div class="aspect-[3/4] relative">
+<img alt="High contrast portrait of race car driver in red suit, serious expression, dramatic dark lighting" class="object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="High contrast portrait of race car driver in red suit, serious expression, dramatic dark lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb8FwYWRUG7U2Yzg19ad-tllJ213mwd9WFFWPYnt1GuXgAua-NVsVOyh0bMHMOUhkhntUBFY7r7VsePin2UJvAjWKo_Ifxw90bvPxFos47lPJC8RAvfOSN-693zYFDAXIWLJdj4TrHVtYXtGRFjEKCFg-yg9uRGMDclyLfeFqM-1KV5LTA_mq3erw2xt__li5daoqHwLBdoRj-z-8BzZieNIfgPfg31DIcnQS71R5BKC50foMBA2vPG0VJ0vJP5fOKXjutNk-oeKA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-black/20 to-transparent"></div>
+</div>
+<div class="p-md relative z-10 border-t border-white/10">
+<h3 class="font-headline-md text-headline-md text-white mb-2">CHARLES LECLERC</h3>
+<div class="flex justify-between items-center border-t border-white/5 pt-4 mt-4">
+<div class="font-mono-data text-mono-data text-ferrari-red">WINS: 07</div>
+<div class="font-mono-data text-mono-data text-ferrari-red">PODIUMS: 36</div>
+</div>
+</div>
+</div>
+<!-- Hamilton Card -->
+<div class="bg-carbon-texture luce-border-yellow relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 font-display-xl text-[120px] leading-none text-white italic">44</div>
+<div class="aspect-[3/4] relative">
+<img alt="High contrast portrait of champion race car driver, intense gaze, cinematic dark background" class="object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="High contrast portrait of champion race car driver, intense gaze, cinematic dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA921TwpaO2r_-XTtUs8Dy7mlR31xqyeQZOh1-0IeCLQ2x3jtz5xmcXfoLzSlVQRjBt5KuJQxHQIlkMaA_2l4boP1_NboZl83N11ZncRhv8enrMA1E_tvarsZGRcETpBI_byKwcorkoAeyZ0yuGN3aWgGr3ZUNC_V56DKAVCm2fWct6SyrXJCEKkhQoEV4bYEeUm335IEVU0BVTZr82tCdDJDFlZ0sDcQjXgELpwCM6KEjsUNc1YLcKTmfTIZ88rBmGJcgLLu--k9I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-black/20 to-transparent"></div>
+</div>
+<div class="p-md relative z-10 border-t border-white/10">
+<h3 class="font-headline-md text-headline-md text-white mb-2">LEWIS HAMILTON</h3>
+<div class="flex justify-between items-center border-t border-white/5 pt-4 mt-4">
+<div class="font-mono-data text-mono-data text-secondary-container">WINS: 103</div>
+<div class="font-mono-data text-mono-data text-secondary-container">PODIUMS: 197</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Team Principal (IL CAPO) -->
+<section class="py-xl bg-[#080808] border-y border-white/5">
+<div class="max-w-7xl mx-auto px-gutter md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-lg items-center">
+<div class="lg:col-span-5 flex flex-col gap-md">
+<div class="inline-flex items-center gap-2 bg-[#1A1A1A] border-l border-ferrari-red px-3 py-1 w-fit">
+<span class="font-mono-data text-mono-data text-white">COMMAND CENTER</span>
+</div>
+<h2 class="font-display-xl text-headline-lg text-white uppercase tracking-tighter leading-tight">
+                        THE STRATEGIST<br/>
+<span class="text-surface-variant">FRED VASSEUR</span>
+</h2>
+<p class="font-body-lg text-body-lg text-inverse-surface max-w-md">
+                        Directing the technical performance division with uncompromising precision. Every calculated maneuver on the pit wall translates directly to tenths found on the asphalt.
+                    </p>
+<div class="h-px w-full bg-gradient-to-r from-ferrari-red to-transparent mt-4"></div>
+</div>
+<div class="lg:col-span-7 relative h-[600px] luce-border-red">
+<img alt="Serious team manager on the pit wall, wearing headset, analyzing data screens, dark cinematic lighting" class="object-cover w-full h-full opacity-80 mix-blend-luminosity" data-alt="Serious team manager on the pit wall, wearing headset, analyzing data screens, dark cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClahTpGQl_JrrasEcUJlStkIWmTHsBVsPBlXYYTmy6vpevY8As2PjhYcQmetSTyPAyuAbKEeKaUAi2MYRvzDfjaS0nWODk-n8WiCHYHAeTwQBJzPj72oa0zZHK0e0Ec_vcYP2e0YZbJosVmnfgEqUpLCqNSQWnImJVjfictoiOkuqv_Rt8DAOisesSHNU5_yU048T9rV9xZyVpru4DyFDD3sufY1Y6SDaxTcU-YZREfUkcey2ifYMUUOTSof0oDFasKsy5Rxvf0Xs"/>
+<!-- HUD overlay elements -->
+<div class="absolute top-4 left-4 w-4 h-4 border-t border-l border-ferrari-red"></div>
+<div class="absolute top-4 right-4 w-4 h-4 border-t border-r border-ferrari-red"></div>
+<div class="absolute bottom-4 left-4 w-4 h-4 border-b border-l border-ferrari-red"></div>
+<div class="absolute bottom-4 right-4 w-4 h-4 border-b border-r border-ferrari-red"></div>
+</div>
+</div>
+</section>
+<!-- Section 4: The Car (LA MACCHINA) -->
+<section class="py-xl relative min-h-screen flex items-center bg-background overflow-hidden">
+<!-- Technical Grid Background -->
+<div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:64px_64px]"></div>
+<div class="relative z-10 w-full max-w-screen-2xl mx-auto px-gutter md:px-12">
+<div class="flex items-center gap-sm mb-lg">
+<div class="w-12 h-px bg-ferrari-red"></div>
+<h2 class="font-headline-lg text-headline-lg text-white uppercase tracking-tighter">LA MACCHINA</h2>
+</div>
+<div class="relative aspect-video w-full bg-[#0A0A0A] border border-white/5 luce-border-red flex items-center justify-center p-md">
+<!-- Placeholder for the car hero image -->
+<img alt="Sleek modern red Formula 1 car viewed from the side profile, high tech garage setting, glowing red lights" class="object-contain w-full h-full max-h-[716px] z-10" data-alt="Sleek modern red Formula 1 car viewed from the side profile, high tech garage setting, glowing red lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWW3jghNGhQmeRcPgT7uL0yIpvSafaeGSrwSF8eTO2AjCP26tYCWfGz0v5Gb8ON4zIxDz5SIOAb0ygGoHGRMBJgPvBSrQpAeyHNg9_ymQ3y4B449SETtKdE2VGOFqZdQMi6A_BAd0wHbHIb-pJckAZiK_kR0gG4krgwAsfTtM2CwMblpn62voyXLgtZYVAuTMIaMaMhmeojpfYuI23PqSLNSYyjvQteSVqe7-w9aeRr8TaCJcs3s3WZ2O1xw-K7iDusmQbP6s2sQs"/>
+<!-- Technical Callouts -->
+<div class="absolute top-[20%] left-[10%] z-20 flex flex-col items-start hidden md:flex">
+<div class="font-mono-data text-mono-data text-white bg-black/60 px-2 py-1 border border-ferrari-red/50 backdrop-blur-md">AERO.FRONT_WING_V4</div>
+<div class="h-16 w-px bg-ferrari-red shadow-[0_0_8px_rgba(255,40,0,0.8)] origin-top transform rotate-45"></div>
+</div>
+<div class="absolute bottom-[30%] right-[15%] z-20 flex flex-col items-end hidden md:flex">
+<div class="h-24 w-px bg-ferrari-red shadow-[0_0_8px_rgba(255,40,0,0.8)] origin-bottom transform -rotate-45"></div>
+<div class="font-mono-data text-mono-data text-white bg-black/60 px-2 py-1 border border-ferrari-red/50 backdrop-blur-md">PU.066/12_HYBRID</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (JSON execution) -->
+<footer class="w-full px-12 py-8 flex flex-col md:flex-row justify-between items-center gap-4 bg-[#0A0A0A] w-full border-t border-white/5 border-t border-[#FF2800]/20 flat">
+<div class="text-[#FF2800] font-bold font-mono-data text-[10px] uppercase tracking-[0.2em]">
+            © 2024 SCUDERIA FERRARI - TECHNICAL PERFORMANCE DIVISION
+        </div>
+<div class="flex gap-6 items-center">
+<a class="font-mono-data text-[10px] uppercase tracking-[0.2em] text-gray-600 hover:text-[#FF2800] transition-colors" href="#">TELEMETRY DATA</a>
+<a class="font-mono-data text-[10px] uppercase tracking-[0.2em] text-gray-600 hover:text-[#FF2800] transition-colors" href="#">PRIVACY POLICY</a>
+<a class="font-mono-data text-[10px] uppercase tracking-[0.2em] text-gray-600 hover:text-[#FF2800] transition-colors" href="#">RACE ARCHIVE</a>
+<a class="font-mono-data text-[10px] uppercase tracking-[0.2em] text-gray-600 hover:text-[#FF2800] transition-colors" href="#">PARTNERS</a>
+</div>
+</footer>
+</body></html>
